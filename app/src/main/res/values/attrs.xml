@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="getColor" format="color" />
+    <attr name="colorTitle" format="color" />
+
+    <attr name="strokeColorBtnOutline" format="color" />
+    <attr name="textColorBtnOutline" format="color" />
+
+</resources>

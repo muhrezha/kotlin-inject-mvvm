@@ -1,0 +1,21 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item android:left="@dimen/padding_1" android:top="@dimen/padding_1"
+                android:right="@dimen/padding_1" android:bottom="@dimen/padding_1">
+                <shape android:shape="rectangle">
+                    <solid android:color="?attr/getColor" />
+                    <corners android:radius="@dimen/btn_radius_10" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="?attr/getColor" />
+            <corners android:radius="@dimen/btn_radius_10" />
+        </shape>
+    </item>
+
+</selector>

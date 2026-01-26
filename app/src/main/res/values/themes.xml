@@ -1,0 +1,41 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Theme 1 : Yellow   -->
+    <style name="Theme.MyApp.Yellow" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/yellow_primary</item>
+        <item name="colorPrimaryContainer">@color/yellow_primary_variant</item>
+        <item name="colorSecondary">@color/yellow_accent</item>
+        <item name="colorSecondaryContainer">@color/yellow_accent</item>
+
+        <!-- Custom attrs -->
+        <item name="getColor">@color/yellow_primary</item>
+        <item name="colorTitle">@color/yellow_primary</item>
+        <item name="strokeColorBtnOutline">@color/yellow_primary</item>
+        <item name="textColorBtnOutline">@color/yellow_primary</item>
+    </style>
+
+    <!-- Theme 2 : Blue      -->
+    <style name="Theme.MyApp.Blue" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue_primary</item>
+        <item name="colorPrimaryContainer">@color/blue_primary_variant</item>
+        <item name="colorSecondary">@color/blue_accent</item>
+        <item name="colorSecondaryContainer">@color/blue_accent</item>
+
+        <!-- Custom attrs -->
+        <item name="getColor">@color/blue_primary</item>
+        <item name="colorTitle">@color/blue_primary</item>
+        <item name="strokeColorBtnOutline">@color/blue_primary</item>
+        <item name="textColorBtnOutline">@color/blue_primary</item>
+
+    </style>
+
+
+
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Professional" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Professional" parent="Base.Theme.Professional" />
+</resources>

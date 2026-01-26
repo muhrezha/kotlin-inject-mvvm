@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PROF</string>
+
+    <!-- Dialog Titles -->
+    <string name="error_title">Terjadi Kesalahan</string>
+    <string name="warning_title">Perhatian</string>
+    <string name="info_title">Informasi</string>
+
+    <!-- Dialog Messages -->
+    <string name="understand">Mengerti</string>
+    <string name="try_again">Coba Lagi</string>
+    <string name="cancel">Batal</string>
+    <string name="ok">OK</string>
+
+    <!-- Error Messages -->
+    <string name="error_network">Kami mengalami kesulitan memuat aplikasi sepenuhnya. Kemungkinan koneksi internet sedang lambat atau ada kendala jaringan. Coba sambungkan ulang dan pastikan koneksi internet stabil, ya.</string>
+    <string name="error_timeout">Waktu koneksi habis. Silakan coba lagi.</string>
+    <string name="error_server">Server sedang bermasalah. Silakan coba lagi nanti.</string>
+    <string name="error_unknown">Terjadi kesalahan yang tidak diketahui.</string>
+
+    <!-- Dialog Details -->
+    <string name="show_details">Tampilkan Detail</string>
+    <string name="hide_details">Sembunyikan Detail</string>
+
+    <!-- Icons Description -->
+    <string name="warning_icon">Icon Peringatan</string>
+    <string name="error_icon">Icon Error</string>
+
+    <string name="hello">Hello World</string>
+    <string name="change_language">Change Language</string>
+
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme 1: Yellow -->
+    <color name="yellow_primary">#FFD740</color>
+    <color name="yellow_primary_variant">#FFC400</color>
+    <color name="yellow_accent">#40C4FF</color>
+
+    <!-- Theme 2: Blue -->
+    <color name="blue_primary">#1354BC</color>
+    <color name="blue_primary_variant">#3275E0</color>
+    <color name="blue_accent">#03A9F4</color>
+
+    <!-- Text Colors -->
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorTextTertiary">#9E9E9E</color>
+
+    <!-- Status Colors -->
+    <color name="colorSuccess">#4CAF50</color>
+    <color name="colorWarning">#FF9800</color>
+    <color name="colorError">#F44336</color>
+    <color name="colorInfo">#2196F3</color>
+
+    <!-- Background Colors -->
+    <color name="colorBackground">#FAFAFA</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorSurfaceVariant">#F5F5F5</color>
+
+    <!-- Divider & Outline -->
+    <color name="colorDivider">#E0E0E0</color>
+    <color name="colorOutline">#BDBDBD</color>
+
+    <color name="black">#FF000000</color>
+    <color name="grey">#A4A4A4</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green">#4CAF50</color>
+    <color name="amber">#FF9800</color>
+    <color name="red">#F44336</color>
+    <color name="blue">#2196F3</color>
+
+</resources>
