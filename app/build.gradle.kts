@@ -83,8 +83,19 @@ dependencies {
     implementation("com.google.dagger:hilt-android:2.47")
     kapt("com.google.dagger:hilt-compiler:2.47")
 
-    // Activity
+    // Activity & Fragment
     implementation("androidx.activity:activity-ktx:1.8.2")
+    implementation("androidx.fragment:fragment-ktx:1.6.2")
+
+    // RecyclerView & SwipeRefreshLayout
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
+    implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.1.0")
+
+    // Coil - image loading (Kotlin-first)
+    implementation("io.coil-kt:coil:2.5.0")
+
+    // Shimmer - loading placeholder animation
+    implementation("com.facebook.shimmer:shimmer:0.5.0")
 
 }
 
