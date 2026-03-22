@@ -173,7 +173,7 @@ class LoginActivity : BaseActivity() {
                 val tokenInfo = tokenManager.getTokenInfo()
                 Log.w(Constant.TAG, tokenInfo)
 
-                delay(1000)
+//                delay(1000)
 
                 showToast("Success!")
             } else {

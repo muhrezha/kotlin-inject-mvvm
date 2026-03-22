@@ -1,12 +1,15 @@
 package co.id.rezha.professional.ui.login
 
+import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import co.id.rezha.professional.data.local.tables.Token
 import co.id.rezha.professional.data.network.BaseState
 import co.id.rezha.professional.data.network.request.AuthRequest
 import co.id.rezha.professional.data.network.responses.AuthResponse
 import co.id.rezha.professional.data.repositories.PayuungRepository
 import co.id.rezha.professional.data.repositories.TokenRepository
+import co.id.rezha.professional.helpers.Constant
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -30,7 +33,7 @@ class LoginViewModel @Inject constructor(
                     .onSuccess { baseResponse ->
                         baseResponse.data?.let { authData ->
                             _authState.value = BaseState.Success(authData)
-//                            saveTokenToDatabase(authData)
+                            saveTokenToDatabase(authData)
                         } ?: run {
                             _authState.value = BaseState.Error(
                                 message = baseResponse.message ?: "Data is empty",
@@ -51,43 +54,43 @@ class LoginViewModel @Inject constructor(
     }
 
 
-//    private suspend fun saveTokenToDatabase(authResponse: AuthResponse) {
-//        try {
-//            val token = Token(
-//                id = 1,
-//                accessToken = authResponse.accessToken,
-//                refreshToken = authResponse.refreshToken,
-//                tokenType = authResponse.tokenType,
-//                expiresIn = authResponse.expiresIn,
-//                fcmToken = authResponse.fcmToken,
-////                isPakarActive = authResponse.isPakarActive ?: false,
-//                papriRefreshToken = authResponse.papriRefreshToken,
-//                pakarRefreshToken = authResponse.pakarRefreshToken,
-//                createdAt = System.currentTimeMillis(),
-//                updatedAt = System.currentTimeMillis()
-//            )
-//
-//            val saveSuccess = tokenRepository.saveToken(token)
-//
-//            if (saveSuccess) {
-//                Log.w(Constant.TAG,"✅ Token saved successfully")
-//                Log.w(Constant.TAG,"🔑 Access Token: ${authResponse.accessToken?.take(20)}...")
-//                Log.w(Constant.TAG,"🔄 Refresh Token: ${authResponse.refreshToken?.take(20)}...")
-//                // Verifikasi token tersimpan
+    private suspend fun saveTokenToDatabase(authResponse: AuthResponse) {
+        try {
+            val token = Token(
+                id = 1,
+                accessToken = authResponse.accessToken,
+                refreshToken = authResponse.refreshToken,
+                tokenType = authResponse.tokenType,
+                expiresIn = authResponse.expiresIn,
+                fcmToken = authResponse.fcmToken,
+//                isPakarActive = authResponse.isPakarActive ?: false,
+                papriRefreshToken = authResponse.papriRefreshToken,
+                pakarRefreshToken = authResponse.pakarRefreshToken,
+                createdAt = System.currentTimeMillis(),
+                updatedAt = System.currentTimeMillis()
+            )
+
+            val saveSuccess = tokenRepository.saveToken(token)
+
+            if (saveSuccess) {
+                Log.w(Constant.TAG,"Token saved successfully")
+                Log.w(Constant.TAG,"Access Token: ${authResponse.accessToken?.take(20)}...")
+                Log.w(Constant.TAG,"Refresh Token: ${authResponse.refreshToken?.take(20)}...")
+                // Verifikasi token tersimpan
 //                verifyTokenSaved()
-//            } else {
-//                Log.w(Constant.TAG,"❌ Failed to save token")
-//            }
-//
-////            tokenRepository.saveToken(token)
-////            Log.w(Constant.TAG,"✅ Token saved successfully")
-////            Log.w(Constant.TAG,"🔑 Access Token: ${authResponse.accessToken?.take(20)}...")
-////            Log.w(Constant.TAG,"🔄 Refresh Token: ${authResponse.refreshToken?.take(20)}...")
-//        } catch (e: Exception) {
-//            Log.w(Constant.TAG,"💥 Error saving token: ${e.message}")
-//            e.printStackTrace()
-//        }
-//    }
+            } else {
+                Log.w(Constant.TAG,"Failed to save token")
+            }
+
+//            tokenRepository.saveToken(token)
+//            Log.w(Constant.TAG,"Token saved successfully")
+//            Log.w(Constant.TAG,"Access Token: ${authResponse.accessToken?.take(20)}...")
+//            Log.w(Constant.TAG,"Refresh Token: ${authResponse.refreshToken?.take(20)}...")
+        } catch (e: Exception) {
+            Log.w(Constant.TAG,"Error saving token: ${e.message}")
+            e.printStackTrace()
+        }
+    }
 //
 //    private suspend fun verifyTokenSaved() {
 //        // Cek apakah token benar-benar tersimpan

@@ -30,7 +30,7 @@ class TokenManager @Inject constructor(
             val saveSuccess = tokenRepository.saveToken(token)
 
             if (saveSuccess) {
-                Log.w(Constant.TAG,"✅ TokenManager: Token saved successfully")
+                Log.w(Constant.TAG,"TokenManager: Token saved successfully")
             } else {
                 Log.w(Constant.TAG,"❌ TokenManager: Failed to save token")
             }

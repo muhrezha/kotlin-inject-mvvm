@@ -38,7 +38,7 @@ abstract class AppDatabase : RoomDatabase() {
 
         fun getInstance(context: Context): AppDatabase {
             return INSTANCE ?: synchronized(this) {
-                val instance = Room.databaseBuilder(context.applicationContext, AppDatabase::class.java, "app_database")
+                val instance = Room.databaseBuilder(context.applicationContext, AppDatabase::class.java, "prof_database.db")
                     .addMigrations(
                         AppMigration.MIGRATION_1_2,
                         AppMigration.MIGRATION_2_3,

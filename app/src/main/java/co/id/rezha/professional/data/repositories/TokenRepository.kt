@@ -13,7 +13,7 @@ class TokenRepository @Inject constructor(
     suspend fun saveToken(token: Token): Boolean {
         return try {
             val rowId = tokenDao.insert(token)
-            Log.w(Constant.TAG,"✅ Token inserted with rowId: $rowId")
+            Log.w(Constant.TAG,"Token inserted with rowId: $rowId")
             rowId > 0 // Return true jika berhasil
         } catch (e: Exception) {
             Log.w(Constant.TAG,"💥 Error inserting token: ${e.message}")
